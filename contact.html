@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Ashu Kumar</title>
+  <meta name="description" content="Get in touch with Ashu Kumar for internships, collaborations, or opportunities in software development and AI/ML." />
+  <meta name="author" content="Ashu Kumar" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://example.com/contact.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact — Ashu Kumar" />
+  <meta property="og:description" content="Get in touch with Ashu Kumar for internships, collaborations, or opportunities." />
+  <meta property="og:url" content="https://example.com/contact.html" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Contact — Ashu Kumar" />
+  <meta name="twitter:description" content="Get in touch with Ashu Kumar for internships, collaborations, or opportunities." />
+
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <span class="brand__prompt">~/</span>ashu.dev<span class="brand__cursor">_</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span aria-hidden="true">☰</span> Menu
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+        <ul>
+          <li><a href="index.html"><span class="line-no">01</span> home.html</a></li>
+          <li><a href="about.html"><span class="line-no">02</span> about.html</a></li>
+          <li><a href="projects.html"><span class="line-no">03</span> projects.html</a></li>
+          <li><a href="contact.html" aria-current="page"><span class="line-no">04</span> contact.html</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="page-heading" style="padding-block: var(--space-4) var(--space-3);">
+      <div class="container">
+        <div class="section-heading">
+          <span class="line-no" aria-hidden="true">§</span>
+          <h1 id="page-heading">Get in touch</h1>
+        </div>
+        <p style="max-width: 42rem;">
+          Open to internships, collaborations, and entry-level SDE / AI-ML
+          opportunities. Fill out the form below or email me directly — all
+          fields are keyboard and screen-reader accessible.
+        </p>
+      </div>
+    </section>
+
+    <section aria-labelledby="form-heading">
+      <div class="container">
+        <h2 id="form-heading" class="visually-hidden">Contact form</h2>
+
+        <form id="contact-form" class="form-grid" novalidate>
+          <fieldset>
+            <legend>Your details</legend>
+
+            <div class="field">
+              <label for="name">Full name <span class="required-flag" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="name-error"
+              />
+              <p id="name-error" class="error-msg" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address <span class="required-flag" aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-describedby="email-hint email-error"
+              />
+              <span id="email-hint" class="hint">We'll only use this to reply to you.</span>
+              <p id="email-error" class="error-msg" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" autocomplete="off">
+                <option value="internship">Internship opportunity</option>
+                <option value="collaboration">Project collaboration</option>
+                <option value="hiring">Hiring / full-time role</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Message <span class="required-flag" aria-hidden="true">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                required
+                aria-required="true"
+                aria-describedby="message-hint message-error"
+              ></textarea>
+              <span id="message-hint" class="hint">Minimum 10 characters.</span>
+              <p id="message-error" class="error-msg" role="alert" aria-live="polite"></p>
+            </div>
+          </fieldset>
+
+          <div>
+            <button class="btn btn--primary" type="submit">Send message</button>
+          </div>
+
+          <p id="form-status" class="form-status" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section aria-labelledby="alt-contact-heading">
+      <div class="container">
+        <div class="section-heading">
+          <span class="line-no" aria-hidden="true">§</span>
+          <h2 id="alt-contact-heading">Other ways to reach me</h2>
+        </div>
+        <ul>
+          <li>Email: <a href="mailto:ashu@example.com">ashu@example.com</a></li>
+          <li>GitHub: <a href="https://github.com/example">github.com/example</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/example">linkedin.com/in/example</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Ashu Kumar. All rights reserved.</p>
+      <nav aria-label="Social media">
+        <ul class="social-links">
+          <li><a href="https://github.com/example">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/example">LinkedIn</a></li>
+          <li><a href="mailto:ashu@example.com">Email</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
